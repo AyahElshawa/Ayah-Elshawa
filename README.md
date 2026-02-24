@@ -1,8 +1,7 @@
 # Hi there 👋 I'm Ayah!
 
-👩‍🎓 Master's student in Computer Science
 # 💫 About Me:
-currently a master's student in computer science 
+👩‍🎓 Master's student in Computer Science
 
 
 # 💻 Tech Stack:
